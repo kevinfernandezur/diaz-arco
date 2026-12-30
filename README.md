@@ -13,3 +13,7 @@ Producción: https://diaz-arco-preview.vercel.app
 - Cotización: reemplazar el prototipo mailto por formulario Website/CRM, con validación y gestión de solicitudes.
 - Fotografías de referencia deben sustituirse por fotografías autorizadas de la empresa y sus proyectos; fotos de fundadores pendientes.
 - Odoo no está desplegado todavía; esta es una versión estática de revisión.
+
+
+## Segunda propuesta visual
+Inicio reconstruido con banner exclusivamente fotográfico, presentación editorial, galería horizontal y servicios desplegables mediante HTML details/summary. El carrusel y las secciones se pueden implementar con snippets Website de Odoo; la galería y los filtros pueden vincularse a un modelo de proyectos.
