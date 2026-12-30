@@ -17,3 +17,7 @@ Producción: https://diaz-arco-preview.vercel.app
 
 ## Segunda propuesta visual
 Inicio reconstruido con banner exclusivamente fotográfico, presentación editorial, galería horizontal y servicios desplegables mediante HTML details/summary. El carrusel y las secciones se pueden implementar con snippets Website de Odoo; la galería y los filtros pueden vincularse a un modelo de proyectos.
+
+
+## Tercera propuesta visual
+Nueva composición con tipografía serif, cabecera editorial, carrusel a ancho completo, selector de proyectos y servicios agrupados visualmente. Las páginas mantienen rutas y funcionalidades existentes y están preparadas para su traslado a QWeb/Website de Odoo.
